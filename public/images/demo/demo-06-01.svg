@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360">
+      <defs>
+        <linearGradient id="metal" x2=".85" y2="1"><stop stop-color="#d3deed"/><stop offset=".46" stop-color="#8192ab"/><stop offset="1" stop-color="#34445c"/></linearGradient>
+        <linearGradient id="dark" x2=".8" y2="1"><stop stop-color="#495a74"/><stop offset=".5" stop-color="#233149"/><stop offset="1" stop-color="#101a2b"/></linearGradient>
+        <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#172951"/><stop offset=".5" stop-color="#635bff"/><stop offset=".8" stop-color="#bca5ff"/><stop offset="1" stop-color="#635bff"/></linearGradient>
+        <linearGradient id="accent" x2="1" y2="1"><stop stop-color="#bca5ff"/><stop offset="1" stop-color="#635bff"/></linearGradient>
+        <filter id="blur" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+      </defs><ellipse cx="250" cy="310" rx="155" ry="13" fill="#1d2940" opacity=".23" filter="url(#blur)"/><g transform="translate(0 0)"><path d="M140 100 Q180 72 217 104 H283 Q320 72 360 100 Q393 127 405 238 Q403 276 372 267 L312 218 H188 L128 267 Q97 276 95 238 Q107 127 140 100Z" fill="url(#metal)" stroke="#5a6b84" stroke-width="3"/>
+    <circle cx="184" cy="150" r="28" fill="#23334b" stroke="none" stroke-width="2"/><rect x="177" y="130" width="14" height="40" rx="3" fill="#7486a1" stroke="none" stroke-width="2"/><rect x="164" y="143" width="40" height="14" rx="3" fill="#7486a1" stroke="none" stroke-width="2"/>
+    <circle cx="217" cy="200" r="20" fill="#1b2940" stroke="none" stroke-width="2"/><circle cx="283" cy="200" r="20" fill="#1b2940" stroke="none" stroke-width="2"/>
+    <circle cx="316" cy="125" r="8" fill="url(#accent)" stroke="none" stroke-width="2"/><circle cx="334" cy="145" r="8" fill="url(#accent)" stroke="none" stroke-width="2"/><circle cx="298" cy="145" r="8" fill="url(#accent)" stroke="none" stroke-width="2"/><circle cx="316" cy="164" r="8" fill="url(#accent)" stroke="none" stroke-width="2"/><rect x="233" y="132" width="34" height="8" rx="5" fill="#566982" stroke="none" stroke-width="2"/></g></svg>

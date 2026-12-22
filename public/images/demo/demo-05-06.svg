@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360"><defs>
+  <linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#c8d3e4"/><stop offset=".42" stop-color="#718198"/><stop offset="1" stop-color="#303b51"/></linearGradient>
+  <linearGradient id="dark" x2=".8" y2="1"><stop stop-color="#46536b"/><stop offset=".5" stop-color="#172137"/><stop offset="1" stop-color="#070e1c"/></linearGradient>
+  <linearGradient id="screen" x2="1" y2="1"><stop stop-color="#10245f"/><stop offset=".45" stop-color="#c24e79"/><stop offset=".7" stop-color="#ffaac9"/><stop offset="1" stop-color="#2348c8"/></linearGradient>
+  <linearGradient id="ribbon" x2="1" y2="1"><stop stop-color="#ffaac9"/><stop offset=".35" stop-color="#c24e79"/><stop offset=".65" stop-color="#ffaac9"/><stop offset="1" stop-color="#4635ce"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs><ellipse cx="250" cy="320" rx="150" ry="12" fill="#19233a" opacity=".18" filter="url(#shadow)"/>
+<path d="M237 229 L268 229 L272 302 L307 312 L307 317 L190 317 L190 312 L230 300Z" fill="url(#metal)"/>
+<rect x="56" y="44" width="388" height="218" rx="8" fill="url(#dark)" stroke="#64748b" stroke-width="3"/>
+<rect x="65" y="53" width="370" height="195" rx="2" fill="url(#screen)"/>
+<path d="M65 202 Q150 65 230 151 T435 77 L435 131 Q338 223 251 186 T65 239Z" fill="url(#ribbon)"/>
+<circle cx="250" cy="255" r="2" fill="#8ba1ce"/></svg>
